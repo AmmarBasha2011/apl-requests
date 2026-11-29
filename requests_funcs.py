@@ -6,18 +6,15 @@ Full HTTP client with Arabic keywords
 REQUESTS_FUNCS = {
     # === الطرق الأساسية (Basic Methods) ===
     "احذف": "requests.delete",
-    "رأس": "requests.head",
     "خيارات": "requests.options",
     "اطلب": "requests.request",
     "اتصل": "requests.Session",
     
     # === اختصارات (Shortcuts) ===
     "جيت": "requests.get",
-    "put": "requests.put",
     "head": "requests.head",
     
     # === GET requests ===
-    "تصفح_طلبات": "requests.get",
 
     # === POST requests ===
     "ادخل": "requests.post",
@@ -41,7 +38,6 @@ REQUESTS_FUNCS = {
     
     # === محتوى الاستجابة (Response Content) ===
     "نص_الاستجابة": "response.text",
-    "نص_الاستجابة": "response.text",
     "محتوى": "response.content",
     "محتوى_الاستجابة": "response.content",
     "بايت_الاستجابة": "response.content",
@@ -49,7 +45,6 @@ REQUESTS_FUNCS = {
     "جسون_طلبات": "response.json()",
     "بيانات_جسون": "response.json()",
     "html": "response.text",
-    "صفحة_طلبات": "response.text",
     "مصدر": "response.text",
     "كود": "response.text",
     
@@ -93,7 +88,6 @@ REQUESTS_FUNCS = {
     "معاملات": "params",
     "استعلام_طلبات": "params",
     "معاملات_طلب": "params",
-    "فلتر_طلبات": "params",
     "حد": "params",
     "صفحة_طلبات": "params",
     "ترتيب_طلبات": "params",
@@ -108,7 +102,6 @@ REQUESTS_FUNCS = {
     
     # === رؤوس الطلب (Request Headers) ===
     "رؤوس_الطلب": "headers",
-    "وكيل_المستخدم": "headers",
     "تفويض": "headers",
     "رمز_طلبات": "headers",
     "مفتاح_ api_طلبات": "headers",
