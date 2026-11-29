@@ -313,5 +313,5 @@ REQUESTS_HELP = [
 ]
 
 IMPORT_NAME = "requests"
-IMPORT_CHECK = "requests\."
+IMPORT_CHECK = r"requests\."
 IMPORT_STATEMENT = "import requests"
