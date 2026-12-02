@@ -268,6 +268,12 @@ REQUESTS_FUNCS = {
     "معرف_الطلب": "response.headers.get('X-Request-Id')",
     "معرف_الارتباط": "response.headers.get('X-Correlation-Id')",
     "معرف_التتبع": "response.headers.get('X-Trace-Id')",
+    "أرسل_إلى": "requests.post",
+    "احصل_على": "requests.get",
+    "بوست": "requests.post",
+    "جلسة_طلبات": "requests.Session",
+    "صحح": "requests.patch",
+    "ضع_في": "requests.put",
 }
 
 REQUESTS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(REQUESTS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
