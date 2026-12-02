@@ -207,6 +207,12 @@
 | `معرف_الطلب` | `response.headers.get('X-Request-Id')` | دالة |
 | `معرف_الارتباط` | `response.headers.get('X-Correlation-Id')` | دالة |
 | `معرف_التتبع` | `response.headers.get('X-Trace-Id')` | دالة |
+| `أرسل_إلى` | `requests.post` | دالة |
+| `احصل_على` | `requests.get` | دالة |
+| `بوست` | `requests.post` | دالة |
+| `جلسة_طلبات` | `requests.Session` | دالة |
+| `صحح` | `requests.patch` | دالة |
+| `ضع_في` | `requests.put` | دالة |
 
 ## الملفات
 
